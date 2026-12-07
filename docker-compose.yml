@@ -1,0 +1,28 @@
+services:
+  pingr:
+    build: .
+    ports: ["4001:4001"]
+    env_file:
+      - path: ./server/.env
+        required: false
+    environment:
+      DATABASE_PATH: /app/data/outreach.db
+      UPLOAD_DIR: /app/data/uploads
+      STATIC_DIR: /app/client/dist
+      ALLOWED_ORIGINS: http://localhost:4001
+      # Use the bundled Ollama service when started with: docker compose --profile ollama up
+      OLLAMA_URL: ${OLLAMA_URL_DOCKER:-http://ollama:11434}
+    volumes:
+      - pingr-data:/app/data
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    volumes:
+      - ollama-models:/root/.ollama
+    ports: ["11434:11434"]
+
+volumes:
+  pingr-data:
+  ollama-models:
