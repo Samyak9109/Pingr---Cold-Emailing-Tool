@@ -1,0 +1,2032 @@
+[
+ {
+  "name": "Razorpay",
+  "domain": "razorpay.com",
+  "careers_url": "https://razorpay.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series F",
+  "tags": [
+   "fintech",
+   "payments"
+  ],
+  "github_org": "razorpay"
+ },
+ {
+  "name": "Zerodha",
+  "domain": "zerodha.com",
+  "careers_url": "https://zerodha.com/careers",
+  "city": "Bengaluru",
+  "stage": "Bootstrapped",
+  "tags": [
+   "fintech",
+   "trading"
+  ],
+  "github_org": "zerodha"
+ },
+ {
+  "name": "Groww",
+  "domain": "groww.in",
+  "careers_url": "https://groww.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series E",
+  "tags": [
+   "fintech",
+   "investing"
+  ],
+  "github_org": "growwapp"
+ },
+ {
+  "name": "CRED",
+  "domain": "cred.club",
+  "careers_url": "https://jobs.lever.co/cred",
+  "city": "Bengaluru",
+  "stage": "Series F",
+  "tags": [
+   "fintech",
+   "consumer"
+  ]
+ },
+ {
+  "name": "PhonePe",
+  "domain": "phonepe.com",
+  "careers_url": "https://phonepe.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "fintech",
+   "payments"
+  ],
+  "github_org": "PhonePe"
+ },
+ {
+  "name": "Paytm",
+  "domain": "paytm.com",
+  "careers_url": "https://paytm.com/careers",
+  "city": "Noida",
+  "stage": "Public",
+  "tags": [
+   "fintech",
+   "payments"
+  ]
+ },
+ {
+  "name": "Juspay",
+  "domain": "juspay.in",
+  "careers_url": "https://juspay.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "fintech",
+   "payments"
+  ],
+  "github_org": "juspay"
+ },
+ {
+  "name": "Slice",
+  "domain": "sliceit.com",
+  "careers_url": "https://sliceit.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "fintech"
+  ]
+ },
+ {
+  "name": "Jupiter",
+  "domain": "jupiter.money",
+  "careers_url": "https://jupiter.money/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "fintech"
+  ]
+ },
+ {
+  "name": "Fi Money",
+  "domain": "fi.money",
+  "careers_url": "https://fi.money/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "fintech"
+  ]
+ },
+ {
+  "name": "Open Financial",
+  "domain": "open.money",
+  "careers_url": "https://open.money/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "fintech",
+   "neobank"
+  ]
+ },
+ {
+  "name": "Cashfree Payments",
+  "domain": "cashfree.com",
+  "careers_url": "https://cashfree.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "fintech",
+   "payments"
+  ],
+  "github_org": "cashfree"
+ },
+ {
+  "name": "Pine Labs",
+  "domain": "pinelabs.com",
+  "careers_url": "https://pinelabs.com/careers",
+  "city": "Noida",
+  "stage": "Public",
+  "tags": [
+   "fintech",
+   "payments"
+  ]
+ },
+ {
+  "name": "Setu",
+  "domain": "setu.co",
+  "careers_url": "https://setu.co/careers",
+  "city": "Bengaluru",
+  "stage": "Acquired",
+  "tags": [
+   "fintech",
+   "apis"
+  ],
+  "github_org": "SetuHQ"
+ },
+ {
+  "name": "Perfios",
+  "domain": "perfios.com",
+  "careers_url": "https://perfios.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "fintech",
+   "saas"
+  ]
+ },
+ {
+  "name": "Zeta",
+  "domain": "zeta.tech",
+  "careers_url": "https://zeta.tech/careers",
+  "city": "Mumbai",
+  "stage": "Series C",
+  "tags": [
+   "fintech",
+   "saas"
+  ]
+ },
+ {
+  "name": "Navi",
+  "domain": "navi.com",
+  "careers_url": "https://navi.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "fintech"
+  ]
+ },
+ {
+  "name": "Smallcase",
+  "domain": "smallcase.com",
+  "careers_url": "https://smallcase.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "fintech",
+   "investing"
+  ],
+  "github_org": "smallcase"
+ },
+ {
+  "name": "INDmoney",
+  "domain": "indmoney.com",
+  "careers_url": "https://indmoney.com/careers",
+  "city": "Gurugram",
+  "stage": "Series D",
+  "tags": [
+   "fintech"
+  ]
+ },
+ {
+  "name": "Khatabook",
+  "domain": "khatabook.com",
+  "careers_url": "https://khatabook.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "fintech",
+   "smb"
+  ]
+ },
+ {
+  "name": "OkCredit",
+  "domain": "okcredit.in",
+  "careers_url": "https://okcredit.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "fintech",
+   "smb"
+  ]
+ },
+ {
+  "name": "BharatPe",
+  "domain": "bharatpe.com",
+  "careers_url": "https://bharatpe.com/careers",
+  "city": "New Delhi",
+  "stage": "Series E",
+  "tags": [
+   "fintech",
+   "payments"
+  ]
+ },
+ {
+  "name": "MobiKwik",
+  "domain": "mobikwik.com",
+  "careers_url": "https://mobikwik.com/careers",
+  "city": "Gurugram",
+  "stage": "Public",
+  "tags": [
+   "fintech",
+   "payments"
+  ]
+ },
+ {
+  "name": "PolicyBazaar",
+  "domain": "policybazaar.com",
+  "careers_url": "https://policybazaar.com/careers",
+  "city": "Gurugram",
+  "stage": "Public",
+  "tags": [
+   "insurtech"
+  ]
+ },
+ {
+  "name": "Acko",
+  "domain": "acko.com",
+  "careers_url": "https://acko.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "insurtech"
+  ]
+ },
+ {
+  "name": "Digit Insurance",
+  "domain": "godigit.com",
+  "careers_url": "https://godigit.com/careers",
+  "city": "Bengaluru",
+  "stage": "Public",
+  "tags": [
+   "insurtech"
+  ]
+ },
+ {
+  "name": "KreditBee",
+  "domain": "kreditbee.in",
+  "careers_url": "https://kreditbee.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "fintech",
+   "lending"
+  ]
+ },
+ {
+  "name": "Money View",
+  "domain": "moneyview.in",
+  "careers_url": "https://moneyview.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "fintech",
+   "lending"
+  ]
+ },
+ {
+  "name": "Scapia",
+  "domain": "scapia.cc",
+  "careers_url": "https://scapia.cc/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "fintech",
+   "travel"
+  ]
+ },
+ {
+  "name": "Stable Money",
+  "domain": "stablemoney.in",
+  "careers_url": "https://stablemoney.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "fintech"
+  ]
+ },
+ {
+  "name": "Lendingkart",
+  "domain": "lendingkart.com",
+  "careers_url": "https://lendingkart.com/careers",
+  "city": "Ahmedabad",
+  "stage": "Series D",
+  "tags": [
+   "fintech",
+   "lending"
+  ]
+ },
+ {
+  "name": "Zepto",
+  "domain": "zeptonow.com",
+  "careers_url": "https://zeptonow.com/careers",
+  "city": "Mumbai",
+  "stage": "Series F",
+  "tags": [
+   "commerce",
+   "quick-commerce"
+  ]
+ },
+ {
+  "name": "Swiggy",
+  "domain": "swiggy.com",
+  "careers_url": "https://swiggy.com/careers",
+  "city": "Bengaluru",
+  "stage": "Public",
+  "tags": [
+   "consumer",
+   "delivery"
+  ]
+ },
+ {
+  "name": "Zomato",
+  "domain": "zomato.com",
+  "careers_url": "https://zomato.com/careers",
+  "city": "Gurugram",
+  "stage": "Public",
+  "tags": [
+   "consumer",
+   "delivery"
+  ]
+ },
+ {
+  "name": "Blinkit",
+  "domain": "blinkit.com",
+  "careers_url": "https://blinkit.com/careers",
+  "city": "Gurugram",
+  "stage": "Acquired",
+  "tags": [
+   "commerce",
+   "quick-commerce"
+  ]
+ },
+ {
+  "name": "Meesho",
+  "domain": "meesho.com",
+  "careers_url": "https://jobs.lever.co/meesho",
+  "city": "Bengaluru",
+  "stage": "Public",
+  "tags": [
+   "commerce",
+   "marketplace"
+  ]
+ },
+ {
+  "name": "Flipkart",
+  "domain": "flipkart.com",
+  "careers_url": "https://flipkart.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "commerce",
+   "marketplace"
+  ],
+  "github_org": "flipkart-incubator"
+ },
+ {
+  "name": "Myntra",
+  "domain": "myntra.com",
+  "careers_url": "https://myntra.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "commerce",
+   "fashion"
+  ],
+  "github_org": "myntra"
+ },
+ {
+  "name": "Nykaa",
+  "domain": "nykaa.com",
+  "careers_url": "https://nykaa.com/careers",
+  "city": "Mumbai",
+  "stage": "Public",
+  "tags": [
+   "commerce",
+   "beauty"
+  ]
+ },
+ {
+  "name": "Lenskart",
+  "domain": "lenskart.com",
+  "careers_url": "https://lenskart.com/careers",
+  "city": "Gurugram",
+  "stage": "Late",
+  "tags": [
+   "commerce",
+   "retail"
+  ]
+ },
+ {
+  "name": "Urban Company",
+  "domain": "urbancompany.com",
+  "careers_url": "https://urbancompany.com/careers",
+  "city": "Gurugram",
+  "stage": "Public",
+  "tags": [
+   "marketplace",
+   "services"
+  ]
+ },
+ {
+  "name": "Ola",
+  "domain": "olacabs.com",
+  "careers_url": "https://olacabs.com/careers",
+  "city": "Bengaluru",
+  "stage": "Public",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "name": "Krutrim",
+  "domain": "olakrutrim.com",
+  "careers_url": "https://olakrutrim.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "ai",
+   "llm"
+  ]
+ },
+ {
+  "name": "Ola Electric",
+  "domain": "olaelectric.com",
+  "careers_url": "https://olaelectric.com/careers",
+  "city": "Bengaluru",
+  "stage": "Public",
+  "tags": [
+   "ev",
+   "hardware"
+  ]
+ },
+ {
+  "name": "Rapido",
+  "domain": "rapido.bike",
+  "careers_url": "https://rapido.bike/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "name": "Porter",
+  "domain": "porter.in",
+  "careers_url": "https://porter.in/careers",
+  "city": "Mumbai",
+  "stage": "Series E",
+  "tags": [
+   "logistics"
+  ]
+ },
+ {
+  "name": "Delhivery",
+  "domain": "delhivery.com",
+  "careers_url": "https://delhivery.com/careers",
+  "city": "Gurugram",
+  "stage": "Public",
+  "tags": [
+   "logistics"
+  ]
+ },
+ {
+  "name": "Shiprocket",
+  "domain": "shiprocket.in",
+  "careers_url": "https://shiprocket.in/careers",
+  "city": "New Delhi",
+  "stage": "Series E",
+  "tags": [
+   "logistics",
+   "saas"
+  ]
+ },
+ {
+  "name": "Shadowfax",
+  "domain": "shadowfax.in",
+  "careers_url": "https://shadowfax.in/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "logistics"
+  ]
+ },
+ {
+  "name": "Licious",
+  "domain": "licious.in",
+  "careers_url": "https://licious.in/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "consumer",
+   "d2c"
+  ]
+ },
+ {
+  "name": "Country Delight",
+  "domain": "countrydelight.in",
+  "careers_url": "https://countrydelight.in/careers",
+  "city": "Gurugram",
+  "stage": "Series D",
+  "tags": [
+   "consumer",
+   "d2c"
+  ]
+ },
+ {
+  "name": "Dream Sports",
+  "domain": "dreamsports.group",
+  "careers_url": "https://dreamsports.group/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "gaming",
+   "fantasy"
+  ]
+ },
+ {
+  "name": "MPL",
+  "domain": "mpl.live",
+  "careers_url": "https://mpl.live/careers",
+  "city": "Bengaluru",
+  "stage": "Series E",
+  "tags": [
+   "gaming"
+  ]
+ },
+ {
+  "name": "Games24x7",
+  "domain": "games24x7.com",
+  "careers_url": "https://games24x7.com/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "gaming"
+  ]
+ },
+ {
+  "name": "Nazara Technologies",
+  "domain": "nazara.com",
+  "careers_url": "https://nazara.com/careers",
+  "city": "Mumbai",
+  "stage": "Public",
+  "tags": [
+   "gaming"
+  ]
+ },
+ {
+  "name": "Zupee",
+  "domain": "zupee.com",
+  "careers_url": "https://zupee.com/careers",
+  "city": "Gurugram",
+  "stage": "Series C",
+  "tags": [
+   "gaming"
+  ]
+ },
+ {
+  "name": "Pocket FM",
+  "domain": "pocketfm.com",
+  "careers_url": "https://pocketfm.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "media",
+   "audio"
+  ]
+ },
+ {
+  "name": "Kuku FM",
+  "domain": "kukufm.com",
+  "careers_url": "https://kukufm.com/careers",
+  "city": "Mumbai",
+  "stage": "Series C",
+  "tags": [
+   "media",
+   "audio"
+  ]
+ },
+ {
+  "name": "ShareChat",
+  "domain": "sharechat.co",
+  "careers_url": "https://sharechat.co/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "name": "Dailyhunt",
+  "domain": "dailyhunt.in",
+  "careers_url": "https://dailyhunt.in/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "media"
+  ]
+ },
+ {
+  "name": "InMobi",
+  "domain": "inmobi.com",
+  "careers_url": "https://inmobi.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "adtech",
+   "mobile"
+  ]
+ },
+ {
+  "name": "Glance",
+  "domain": "glance.com",
+  "careers_url": "https://glance.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "consumer",
+   "ai"
+  ]
+ },
+ {
+  "name": "Unacademy",
+  "domain": "unacademy.com",
+  "careers_url": "https://unacademy.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "PhysicsWallah",
+  "domain": "pw.live",
+  "careers_url": "https://pw.live/careers",
+  "city": "Noida",
+  "stage": "Public",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "upGrad",
+  "domain": "upgrad.com",
+  "careers_url": "https://upgrad.com/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "Scaler",
+  "domain": "scaler.com",
+  "careers_url": "https://scaler.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "edtech"
+  ],
+  "github_org": "InterviewBit"
+ },
+ {
+  "name": "Masai School",
+  "domain": "masaischool.com",
+  "careers_url": "https://masaischool.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "Coding Ninjas",
+  "domain": "codingninjas.com",
+  "careers_url": "https://codingninjas.com/careers",
+  "city": "Gurugram",
+  "stage": "Series A",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "Vedantu",
+  "domain": "vedantu.com",
+  "careers_url": "https://vedantu.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "BYJU'S",
+  "domain": "byjus.com",
+  "careers_url": "https://byjus.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "Simplilearn",
+  "domain": "simplilearn.com",
+  "careers_url": "https://simplilearn.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "Great Learning",
+  "domain": "mygreatlearning.com",
+  "careers_url": "https://mygreatlearning.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "Postman",
+  "domain": "postman.com",
+  "careers_url": "https://boards.greenhouse.io/postman",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "devtools",
+   "api"
+  ],
+  "github_org": "postmanlabs"
+ },
+ {
+  "name": "Freshworks",
+  "domain": "freshworks.com",
+  "careers_url": "https://freshworks.com/careers",
+  "city": "Chennai",
+  "stage": "Public",
+  "tags": [
+   "saas",
+   "crm"
+  ],
+  "github_org": "freshworks"
+ },
+ {
+  "name": "Zoho",
+  "domain": "zoho.com",
+  "careers_url": "https://zoho.com/careers",
+  "city": "Chennai",
+  "stage": "Bootstrapped",
+  "tags": [
+   "saas",
+   "suite"
+  ],
+  "github_org": "zoho"
+ },
+ {
+  "name": "Chargebee",
+  "domain": "chargebee.com",
+  "careers_url": "https://chargebee.com/careers",
+  "city": "Chennai",
+  "stage": "Series H",
+  "tags": [
+   "saas",
+   "billing"
+  ],
+  "github_org": "chargebee"
+ },
+ {
+  "name": "BrowserStack",
+  "domain": "browserstack.com",
+  "careers_url": "https://browserstack.com/careers",
+  "city": "Mumbai",
+  "stage": "Series B",
+  "tags": [
+   "devtools",
+   "testing"
+  ],
+  "github_org": "browserstack"
+ },
+ {
+  "name": "Hasura",
+  "domain": "hasura.io",
+  "careers_url": "https://hasura.io/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "devtools",
+   "graphql"
+  ],
+  "github_org": "hasura"
+ },
+ {
+  "name": "Appsmith",
+  "domain": "appsmith.com",
+  "careers_url": "https://appsmith.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "devtools",
+   "low-code"
+  ],
+  "github_org": "appsmithorg"
+ },
+ {
+  "name": "Atlan",
+  "domain": "atlan.com",
+  "careers_url": "https://atlan.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "data",
+   "saas"
+  ],
+  "github_org": "atlanhq"
+ },
+ {
+  "name": "CleverTap",
+  "domain": "clevertap.com",
+  "careers_url": "https://clevertap.com/careers",
+  "city": "Mumbai",
+  "stage": "Series D",
+  "tags": [
+   "saas",
+   "martech"
+  ]
+ },
+ {
+  "name": "MoEngage",
+  "domain": "moengage.com",
+  "careers_url": "https://moengage.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series E",
+  "tags": [
+   "saas",
+   "martech"
+  ],
+  "github_org": "moengage"
+ },
+ {
+  "name": "WebEngage",
+  "domain": "webengage.com",
+  "careers_url": "https://webengage.com/careers",
+  "city": "Mumbai",
+  "stage": "Series B",
+  "tags": [
+   "saas",
+   "martech"
+  ]
+ },
+ {
+  "name": "Gupshup",
+  "domain": "gupshup.io",
+  "careers_url": "https://gupshup.io/careers",
+  "city": "Bengaluru",
+  "stage": "Series F",
+  "tags": [
+   "saas",
+   "messaging"
+  ]
+ },
+ {
+  "name": "Exotel",
+  "domain": "exotel.com",
+  "careers_url": "https://exotel.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "saas",
+   "communications"
+  ]
+ },
+ {
+  "name": "Yellow.ai",
+  "domain": "yellow.ai",
+  "careers_url": "https://yellow.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "ai",
+   "conversational"
+  ]
+ },
+ {
+  "name": "Haptik",
+  "domain": "haptik.ai",
+  "careers_url": "https://haptik.ai/careers",
+  "city": "Mumbai",
+  "stage": "Acquired",
+  "tags": [
+   "ai",
+   "conversational"
+  ]
+ },
+ {
+  "name": "Uniphore",
+  "domain": "uniphore.com",
+  "careers_url": "https://uniphore.com/careers",
+  "city": "Chennai",
+  "stage": "Series E",
+  "tags": [
+   "ai",
+   "speech"
+  ]
+ },
+ {
+  "name": "Observe.AI",
+  "domain": "observe.ai",
+  "careers_url": "https://observe.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "ai",
+   "saas"
+  ]
+ },
+ {
+  "name": "Sprinklr",
+  "domain": "sprinklr.com",
+  "careers_url": "https://sprinklr.com/careers",
+  "city": "Gurugram",
+  "stage": "Public",
+  "tags": [
+   "saas",
+   "cx"
+  ]
+ },
+ {
+  "name": "LeadSquared",
+  "domain": "leadsquared.com",
+  "careers_url": "https://leadsquared.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "saas",
+   "crm"
+  ]
+ },
+ {
+  "name": "Whatfix",
+  "domain": "whatfix.com",
+  "careers_url": "https://whatfix.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Zluri",
+  "domain": "zluri.com",
+  "careers_url": "https://zluri.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Sprinto",
+  "domain": "sprinto.com",
+  "careers_url": "https://sprinto.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "saas",
+   "compliance"
+  ]
+ },
+ {
+  "name": "Scrut Automation",
+  "domain": "scrut.io",
+  "careers_url": "https://scrut.io/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "saas",
+   "compliance"
+  ]
+ },
+ {
+  "name": "Hevo Data",
+  "domain": "hevodata.com",
+  "careers_url": "https://hevodata.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "data",
+   "saas"
+  ]
+ },
+ {
+  "name": "RudderStack",
+  "domain": "rudderstack.com",
+  "careers_url": "https://rudderstack.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "data",
+   "devtools"
+  ],
+  "github_org": "rudderlabs"
+ },
+ {
+  "name": "Mindtickle",
+  "domain": "mindtickle.com",
+  "careers_url": "https://mindtickle.com/careers",
+  "city": "Pune",
+  "stage": "Series E",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Capillary Technologies",
+  "domain": "capillarytech.com",
+  "careers_url": "https://capillarytech.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "saas",
+   "retail"
+  ]
+ },
+ {
+  "name": "Druva",
+  "domain": "druva.com",
+  "careers_url": "https://druva.com/careers",
+  "city": "Pune",
+  "stage": "Late",
+  "tags": [
+   "saas",
+   "security"
+  ]
+ },
+ {
+  "name": "Icertis",
+  "domain": "icertis.com",
+  "careers_url": "https://icertis.com/careers",
+  "city": "Pune",
+  "stage": "Series F",
+  "tags": [
+   "saas",
+   "contracts"
+  ]
+ },
+ {
+  "name": "Innovaccer",
+  "domain": "innovaccer.com",
+  "careers_url": "https://innovaccer.com/careers",
+  "city": "Noida",
+  "stage": "Series E",
+  "tags": [
+   "healthtech",
+   "data"
+  ],
+  "github_org": "innovaccer"
+ },
+ {
+  "name": "Darwinbox",
+  "domain": "darwinbox.com",
+  "careers_url": "https://darwinbox.com/careers",
+  "city": "Hyderabad",
+  "stage": "Series D",
+  "tags": [
+   "saas",
+   "hr"
+  ]
+ },
+ {
+  "name": "Keka",
+  "domain": "keka.com",
+  "careers_url": "https://keka.com/careers",
+  "city": "Hyderabad",
+  "stage": "Series A",
+  "tags": [
+   "saas",
+   "hr"
+  ]
+ },
+ {
+  "name": "Netcore Cloud",
+  "domain": "netcorecloud.com",
+  "careers_url": "https://netcorecloud.com/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "saas",
+   "martech"
+  ]
+ },
+ {
+  "name": "Zenoti",
+  "domain": "zenoti.com",
+  "careers_url": "https://zenoti.com/careers",
+  "city": "Hyderabad",
+  "stage": "Late",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Last9",
+  "domain": "last9.io",
+  "careers_url": "https://last9.io/careers",
+  "city": "Bengaluru",
+  "stage": "Seed",
+  "tags": [
+   "devtools",
+   "observability"
+  ],
+  "github_org": "last9"
+ },
+ {
+  "name": "SigNoz",
+  "domain": "signoz.io",
+  "careers_url": "https://signoz.io/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "devtools",
+   "observability"
+  ],
+  "github_org": "SigNoz"
+ },
+ {
+  "name": "Middleware",
+  "domain": "middleware.io",
+  "careers_url": "https://middleware.io/careers",
+  "city": "Bengaluru",
+  "stage": "Seed",
+  "tags": [
+   "devtools",
+   "observability"
+  ],
+  "github_org": "middlewarehq"
+ },
+ {
+  "name": "Hashnode",
+  "domain": "hashnode.com",
+  "careers_url": "https://hashnode.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "devtools",
+   "community"
+  ]
+ },
+ {
+  "name": "Dyte",
+  "domain": "dyte.io",
+  "careers_url": "https://dyte.io/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "devtools",
+   "video"
+  ],
+  "github_org": "dyte-in"
+ },
+ {
+  "name": "100ms",
+  "domain": "100ms.live",
+  "careers_url": "https://100ms.live/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "devtools",
+   "video"
+  ],
+  "github_org": "100mslive"
+ },
+ {
+  "name": "Sarvam AI",
+  "domain": "sarvam.ai",
+  "careers_url": "https://sarvam.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "github_org": "sarvamai"
+ },
+ {
+  "name": "Gnani.ai",
+  "domain": "gnani.ai",
+  "careers_url": "https://gnani.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "ai",
+   "speech"
+  ]
+ },
+ {
+  "name": "Fractal Analytics",
+  "domain": "fractal.ai",
+  "careers_url": "https://fractal.ai/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "ai",
+   "analytics"
+  ]
+ },
+ {
+  "name": "Mad Street Den",
+  "domain": "madstreetden.com",
+  "careers_url": "https://madstreetden.com/careers",
+  "city": "Chennai",
+  "stage": "Series B",
+  "tags": [
+   "ai",
+   "retail"
+  ]
+ },
+ {
+  "name": "SigTuple",
+  "domain": "sigtuple.com",
+  "careers_url": "https://sigtuple.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "ai",
+   "healthtech"
+  ]
+ },
+ {
+  "name": "Qure.ai",
+  "domain": "qure.ai",
+  "careers_url": "https://qure.ai/careers",
+  "city": "Mumbai",
+  "stage": "Series D",
+  "tags": [
+   "ai",
+   "healthtech"
+  ],
+  "github_org": "qure-ai"
+ },
+ {
+  "name": "Tricog",
+  "domain": "tricog.com",
+  "careers_url": "https://tricog.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "ai",
+   "healthtech"
+  ]
+ },
+ {
+  "name": "Eka Care",
+  "domain": "eka.care",
+  "careers_url": "https://eka.care/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "healthtech"
+  ],
+  "github_org": "eka-care"
+ },
+ {
+  "name": "Practo",
+  "domain": "practo.com",
+  "careers_url": "https://practo.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "healthtech"
+  ]
+ },
+ {
+  "name": "PharmEasy",
+  "domain": "pharmeasy.in",
+  "careers_url": "https://pharmeasy.in/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "healthtech"
+  ]
+ },
+ {
+  "name": "Tata 1mg",
+  "domain": "1mg.com",
+  "careers_url": "https://1mg.com/careers",
+  "city": "Gurugram",
+  "stage": "Acquired",
+  "tags": [
+   "healthtech"
+  ]
+ },
+ {
+  "name": "Cult.fit",
+  "domain": "cult.fit",
+  "careers_url": "https://cult.fit/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "consumer",
+   "health"
+  ]
+ },
+ {
+  "name": "HealthifyMe",
+  "domain": "healthifyme.com",
+  "careers_url": "https://healthifyme.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "consumer",
+   "health"
+  ]
+ },
+ {
+  "name": "Ultrahuman",
+  "domain": "ultrahuman.com",
+  "careers_url": "https://ultrahuman.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "hardware",
+   "health"
+  ]
+ },
+ {
+  "name": "Neysa",
+  "domain": "neysa.ai",
+  "careers_url": "https://neysa.ai/careers",
+  "city": "Mumbai",
+  "stage": "Series A",
+  "tags": [
+   "ai",
+   "infra"
+  ]
+ },
+ {
+  "name": "Composio",
+  "domain": "composio.dev",
+  "careers_url": "https://composio.dev/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "ai",
+   "agents",
+   "devtools"
+  ],
+  "github_org": "ComposioHQ"
+ },
+ {
+  "name": "Lyzr",
+  "domain": "lyzr.ai",
+  "careers_url": "https://lyzr.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Seed",
+  "tags": [
+   "ai",
+   "agents"
+  ],
+  "github_org": "LyzrCore"
+ },
+ {
+  "name": "Wysa",
+  "domain": "wysa.com",
+  "careers_url": "https://wysa.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "ai",
+   "health"
+  ]
+ },
+ {
+  "name": "Skit.ai",
+  "domain": "skit.ai",
+  "careers_url": "https://skit.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "ai",
+   "speech"
+  ]
+ },
+ {
+  "name": "Emergent",
+  "domain": "emergent.sh",
+  "careers_url": "https://emergent.sh/careers",
+  "city": "Bengaluru",
+  "stage": "Seed",
+  "tags": [
+   "ai",
+   "devtools"
+  ]
+ },
+ {
+  "name": "Atomicwork",
+  "domain": "atomicwork.com",
+  "careers_url": "https://atomicwork.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "ai",
+   "saas"
+  ]
+ },
+ {
+  "name": "CoRover",
+  "domain": "corover.ai",
+  "careers_url": "https://corover.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "ai",
+   "conversational"
+  ]
+ },
+ {
+  "name": "Convin",
+  "domain": "convin.ai",
+  "careers_url": "https://convin.ai/careers",
+  "city": "Gurugram",
+  "stage": "Seed",
+  "tags": [
+   "ai",
+   "saas"
+  ]
+ },
+ {
+  "name": "Cars24",
+  "domain": "cars24.com",
+  "careers_url": "https://cars24.com/careers",
+  "city": "Gurugram",
+  "stage": "Late",
+  "tags": [
+   "marketplace",
+   "auto"
+  ]
+ },
+ {
+  "name": "CarDekho",
+  "domain": "cardekho.com",
+  "careers_url": "https://cardekho.com/careers",
+  "city": "Jaipur",
+  "stage": "Late",
+  "tags": [
+   "marketplace",
+   "auto"
+  ]
+ },
+ {
+  "name": "Spinny",
+  "domain": "spinny.com",
+  "careers_url": "https://spinny.com/careers",
+  "city": "Gurugram",
+  "stage": "Series F",
+  "tags": [
+   "marketplace",
+   "auto"
+  ]
+ },
+ {
+  "name": "Ather Energy",
+  "domain": "atherenergy.com",
+  "careers_url": "https://atherenergy.com/careers",
+  "city": "Bengaluru",
+  "stage": "Public",
+  "tags": [
+   "ev",
+   "hardware"
+  ]
+ },
+ {
+  "name": "NoBroker",
+  "domain": "nobroker.in",
+  "careers_url": "https://nobroker.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series E",
+  "tags": [
+   "proptech"
+  ]
+ },
+ {
+  "name": "Info Edge",
+  "domain": "naukri.com",
+  "careers_url": "https://naukri.com/careers",
+  "city": "Noida",
+  "stage": "Public",
+  "tags": [
+   "marketplace",
+   "jobs"
+  ]
+ },
+ {
+  "name": "OYO",
+  "domain": "oyorooms.com",
+  "careers_url": "https://oyorooms.com/careers",
+  "city": "Gurugram",
+  "stage": "Late",
+  "tags": [
+   "travel",
+   "hospitality"
+  ]
+ },
+ {
+  "name": "MakeMyTrip",
+  "domain": "makemytrip.com",
+  "careers_url": "https://makemytrip.com/careers",
+  "city": "Gurugram",
+  "stage": "Public",
+  "tags": [
+   "travel"
+  ]
+ },
+ {
+  "name": "ixigo",
+  "domain": "ixigo.com",
+  "careers_url": "https://ixigo.com/careers",
+  "city": "Gurugram",
+  "stage": "Public",
+  "tags": [
+   "travel"
+  ]
+ },
+ {
+  "name": "EaseMyTrip",
+  "domain": "easemytrip.com",
+  "careers_url": "https://easemytrip.com/careers",
+  "city": "New Delhi",
+  "stage": "Public",
+  "tags": [
+   "travel"
+  ]
+ },
+ {
+  "name": "Airmeet",
+  "domain": "airmeet.com",
+  "careers_url": "https://airmeet.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "saas",
+   "events"
+  ]
+ },
+ {
+  "name": "Skyroot Aerospace",
+  "domain": "skyroot.in",
+  "careers_url": "https://skyroot.in/careers",
+  "city": "Hyderabad",
+  "stage": "Series C",
+  "tags": [
+   "deeptech",
+   "space"
+  ]
+ },
+ {
+  "name": "Pixxel",
+  "domain": "pixxel.space",
+  "careers_url": "https://pixxel.space/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "deeptech",
+   "space"
+  ]
+ },
+ {
+  "name": "BigBasket",
+  "domain": "bigbasket.com",
+  "careers_url": "https://bigbasket.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "commerce",
+   "grocery"
+  ]
+ },
+ {
+  "name": "Tata Neu",
+  "domain": "tataneu.com",
+  "careers_url": "https://tataneu.com/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "commerce"
+  ]
+ },
+ {
+  "name": "Dunzo",
+  "domain": "dunzo.com",
+  "careers_url": "https://dunzo.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "commerce",
+   "delivery"
+  ]
+ },
+ {
+  "name": "Pepper Content",
+  "domain": "peppercontent.io",
+  "careers_url": "https://peppercontent.io/careers",
+  "city": "Mumbai",
+  "stage": "Series B",
+  "tags": [
+   "saas",
+   "content"
+  ]
+ },
+ {
+  "name": "Bounce",
+  "domain": "bounceshare.com",
+  "careers_url": "https://bounceshare.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "name": "Yulu",
+  "domain": "yulu.bike",
+  "careers_url": "https://yulu.bike/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "name": "Zoomcar",
+  "domain": "zoomcar.com",
+  "careers_url": "https://zoomcar.com/careers",
+  "city": "Bengaluru",
+  "stage": "Public",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "name": "Housing.com",
+  "domain": "housing.com",
+  "careers_url": "https://housing.com/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "proptech"
+  ]
+ },
+ {
+  "name": "Square Yards",
+  "domain": "squareyards.com",
+  "careers_url": "https://squareyards.com/careers",
+  "city": "Gurugram",
+  "stage": "Late",
+  "tags": [
+   "proptech"
+  ]
+ },
+ {
+  "name": "Magicbricks",
+  "domain": "magicbricks.com",
+  "careers_url": "https://magicbricks.com/careers",
+  "city": "Noida",
+  "stage": "Late",
+  "tags": [
+   "proptech"
+  ]
+ },
+ {
+  "name": "Treebo",
+  "domain": "treebo.com",
+  "careers_url": "https://treebo.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "travel",
+   "hospitality"
+  ]
+ },
+ {
+  "name": "Thrillophilia",
+  "domain": "thrillophilia.com",
+  "careers_url": "https://thrillophilia.com/careers",
+  "city": "Jaipur",
+  "stage": "Series A",
+  "tags": [
+   "travel"
+  ]
+ },
+ {
+  "name": "Josh Talks",
+  "domain": "joshtalks.com",
+  "careers_url": "https://joshtalks.com/careers",
+  "city": "Noida",
+  "stage": "Series A",
+  "tags": [
+   "edtech"
+  ]
+ },
+ {
+  "name": "Spoken English Practice - Speak",
+  "domain": "speak.com",
+  "careers_url": "https://speak.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "edtech",
+   "ai"
+  ]
+ },
+ {
+  "name": "Rocketlane",
+  "domain": "rocketlane.com",
+  "careers_url": "https://rocketlane.com/careers",
+  "city": "Chennai",
+  "stage": "Series A",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Kissflow",
+  "domain": "kissflow.com",
+  "careers_url": "https://kissflow.com/careers",
+  "city": "Chennai",
+  "stage": "Series A",
+  "tags": [
+   "saas",
+   "low-code"
+  ]
+ },
+ {
+  "name": "Zeotap",
+  "domain": "zeotap.com",
+  "careers_url": "https://zeotap.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "data",
+   "saas"
+  ]
+ },
+ {
+  "name": "Rapyd India",
+  "domain": "rapyd.net",
+  "careers_url": "https://rapyd.net/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "fintech"
+  ]
+ },
+ {
+  "name": "Zypp Electric",
+  "domain": "zypp.app",
+  "careers_url": "https://zypp.app/careers",
+  "city": "Gurugram",
+  "stage": "Series B",
+  "tags": [
+   "ev",
+   "logistics"
+  ]
+ },
+ {
+  "name": "Vahan",
+  "domain": "vahan.ai",
+  "careers_url": "https://vahan.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Seed",
+  "tags": [
+   "ai",
+   "hiring"
+  ]
+ },
+ {
+  "name": "Rephrase.ai",
+  "domain": "rephrase.ai",
+  "careers_url": "https://rephrase.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Acquired",
+  "tags": [
+   "ai",
+   "video"
+  ]
+ },
+ {
+  "name": "Ema Unlimited",
+  "domain": "ema.co",
+  "careers_url": "https://ema.co/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "ai",
+   "agents"
+  ]
+ },
+ {
+  "name": "Qapita",
+  "domain": "qapita.com",
+  "careers_url": "https://qapita.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "fintech",
+   "saas"
+  ]
+ },
+ {
+  "name": "Razorpay Curlec",
+  "domain": "curlec.com",
+  "careers_url": "https://curlec.com/careers",
+  "city": "Bengaluru",
+  "stage": "Late",
+  "tags": [
+   "fintech"
+  ]
+ },
+ {
+  "name": "Leena AI",
+  "domain": "leena.ai",
+  "careers_url": "https://leena.ai/careers",
+  "city": "Bengaluru",
+  "stage": "Series B",
+  "tags": [
+   "ai",
+   "hr"
+  ]
+ },
+ {
+  "name": "Ninjacart",
+  "domain": "ninjacart.com",
+  "careers_url": "https://ninjacart.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "agritech"
+  ]
+ },
+ {
+  "name": "DeHaat",
+  "domain": "agrevolution.in",
+  "careers_url": "https://agrevolution.in/careers",
+  "city": "Patna",
+  "stage": "Series E",
+  "tags": [
+   "agritech"
+  ]
+ },
+ {
+  "name": "Pocket Aces",
+  "domain": "pocketaces.com",
+  "careers_url": "https://pocketaces.com/careers",
+  "city": "Mumbai",
+  "stage": "Series B",
+  "tags": [
+   "media"
+  ]
+ },
+ {
+  "name": "Eloelo",
+  "domain": "eloelo.in",
+  "careers_url": "https://eloelo.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "social",
+   "gaming"
+  ]
+ },
+ {
+  "name": "Mfine",
+  "domain": "mfine.co",
+  "careers_url": "https://mfine.co/careers",
+  "city": "Bengaluru",
+  "stage": "Series C",
+  "tags": [
+   "healthtech"
+  ]
+ },
+ {
+  "name": "Even Healthcare",
+  "domain": "even.in",
+  "careers_url": "https://even.in/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "healthtech"
+  ]
+ },
+ {
+  "name": "Truemeds",
+  "domain": "truemeds.in",
+  "careers_url": "https://truemeds.in/careers",
+  "city": "Mumbai",
+  "stage": "Series B",
+  "tags": [
+   "healthtech"
+  ]
+ },
+ {
+  "name": "CarInfo Vahan Tech",
+  "domain": "cuvora.com",
+  "careers_url": "https://cuvora.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "consumer"
+  ]
+ },
+ {
+  "name": "Turing India",
+  "domain": "turing.com",
+  "careers_url": "https://turing.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series D",
+  "tags": [
+   "ai",
+   "marketplace"
+  ]
+ },
+ {
+  "name": "Observe Sense Labs",
+  "domain": "sensibull.com",
+  "careers_url": "https://sensibull.com/careers",
+  "city": "Bengaluru",
+  "stage": "Series A",
+  "tags": [
+   "fintech",
+   "trading"
+  ],
+  "github_org": "sensibull"
+ },
+ {
+  "name": "Dhan",
+  "domain": "dhan.co",
+  "careers_url": "https://dhan.co/careers",
+  "city": "Mumbai",
+  "stage": "Series A",
+  "tags": [
+   "fintech",
+   "trading"
+  ]
+ },
+ {
+  "name": "Upstox",
+  "domain": "upstox.com",
+  "careers_url": "https://upstox.com/careers",
+  "city": "Mumbai",
+  "stage": "Late",
+  "tags": [
+   "fintech",
+   "trading"
+  ]
+ },
+ {
+  "name": "Angel One",
+  "domain": "angelone.in",
+  "careers_url": "https://angelone.in/careers",
+  "city": "Mumbai",
+  "stage": "Public",
+  "tags": [
+   "fintech",
+   "trading"
+  ]
+ },
+ {
+  "name": "Tickertape",
+  "domain": "tickertape.in",
+  "careers_url": "https://tickertape.in/careers",
+  "city": "Bengaluru",
+  "stage": "Acquired",
+  "tags": [
+   "fintech"
+  ]
+ }
+]
